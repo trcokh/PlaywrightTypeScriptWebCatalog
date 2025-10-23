@@ -1,0 +1,595 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Home" [ref=e5] [cursor=pointer]:
+        - /url: /en
+        - img "WebCatalog" [ref=e6]
+      - generic [ref=e7]:
+        - navigation "Main" [ref=e8]:
+          - list [ref=e10]:
+            - listitem [ref=e11]:
+              - button "Products" [ref=e12] [cursor=pointer]:
+                - text: Products
+                - img [ref=e13]
+        - link "Downloads" [ref=e15] [cursor=pointer]:
+          - /url: /en/downloads
+        - link "Apps" [ref=e16] [cursor=pointer]:
+          - /url: /en/apps
+        - link "Pricing" [ref=e17] [cursor=pointer]:
+          - /url: /en/pricing
+        - link "Help" [ref=e18] [cursor=pointer]:
+          - /url: /en/help
+      - generic [ref=e20]:
+        - button "Sign in" [ref=e21] [cursor=pointer]
+        - button "Download" [ref=e22] [cursor=pointer]:
+          - link "Download" [ref=e23]:
+            - /url: /en/downloads
+  - generic [ref=e24]:
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - img [ref=e28] [cursor=pointer]
+        - textbox "Search for apps and games" [ref=e31]
+      - button "Search" [ref=e32] [cursor=pointer]:
+        - generic [ref=e33]: Search
+        - img
+    - heading "Manage apps and accounts with the WebCatalog suite" [level=1] [ref=e34]
+    - paragraph [ref=e35]: Turn websites into desktop apps, manage multiple accounts, organize your workspace by workflow, and explore a curated catalog of desktop apps—all with the WebCatalog suite, the all-in-one toolkit for managing apps and accounts.
+    - generic [ref=e36]:
+      - link "WebCatalog Desktop Turn websites into desktop apps WebCatalog Desktop" [ref=e38] [cursor=pointer]:
+        - /url: /en/desktop
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - paragraph [ref=e41]: WebCatalog Desktop
+            - paragraph [ref=e42]: Turn websites into desktop apps
+          - generic [ref=e43]:
+            - img [ref=e44]
+            - text: Learn more
+          - img "WebCatalog Desktop" [ref=e47]
+      - generic [ref=e48]:
+        - link "WebCatalog Atlas New tab page" [ref=e50] [cursor=pointer]:
+          - /url: /en/atlas
+          - generic [ref=e52]:
+            - img [ref=e54]
+            - paragraph [ref=e56]: WebCatalog Atlas
+            - paragraph [ref=e57]: New tab page
+        - link "Switchbar Browser picker" [ref=e59] [cursor=pointer]:
+          - /url: /en/switchbar
+          - generic [ref=e61]:
+            - img [ref=e63]
+            - paragraph [ref=e65]: Switchbar
+            - paragraph [ref=e66]: Browser picker
+        - link "Singlebox All-in-one messenger" [ref=e68] [cursor=pointer]:
+          - /url: /en/singlebox
+          - generic [ref=e70]:
+            - img [ref=e72]
+            - paragraph [ref=e74]: Singlebox
+            - paragraph [ref=e75]: All-in-one messenger
+    - generic [ref=e76]:
+      - link "All" [ref=e77] [cursor=pointer]:
+        - /url: /en/apps
+      - link "Books" [ref=e79] [cursor=pointer]:
+        - /url: /en/apps/category/books
+      - link "Business" [ref=e81] [cursor=pointer]:
+        - /url: /en/apps/category/business
+      - link "Education" [ref=e83] [cursor=pointer]:
+        - /url: /en/apps/category/education
+      - link "Entertainment" [ref=e85] [cursor=pointer]:
+        - /url: /en/apps/category/entertainment
+      - link "Finance" [ref=e87] [cursor=pointer]:
+        - /url: /en/apps/category/finance
+      - link "Food & Drink" [ref=e89] [cursor=pointer]:
+        - /url: /en/apps/category/food-drink
+      - link "Games" [ref=e91] [cursor=pointer]:
+        - /url: /en/games
+      - link "Graphics & Design" [ref=e93] [cursor=pointer]:
+        - /url: /en/apps/category/graphics-design
+      - link "Health & Fitness" [ref=e95] [cursor=pointer]:
+        - /url: /en/apps/category/health-fitness
+      - link "Lifestyle" [ref=e97] [cursor=pointer]:
+        - /url: /en/apps/category/lifestyle
+      - link "Medicine" [ref=e99] [cursor=pointer]:
+        - /url: /en/apps/category/medicine
+      - link "Music & Audio" [ref=e101] [cursor=pointer]:
+        - /url: /en/apps/category/music-audio
+      - link "News" [ref=e103] [cursor=pointer]:
+        - /url: /en/apps/category/news
+      - link "Photo & Video" [ref=e105] [cursor=pointer]:
+        - /url: /en/apps/category/photo-video
+      - link "Productivity" [ref=e107] [cursor=pointer]:
+        - /url: /en/apps/category/productivity
+      - link "Reference" [ref=e109] [cursor=pointer]:
+        - /url: /en/apps/category/reference
+      - link "Shopping" [ref=e111] [cursor=pointer]:
+        - /url: /en/apps/category/shopping
+      - link "Social Networking" [ref=e113] [cursor=pointer]:
+        - /url: /en/apps/category/social-networking
+      - link "Software Development" [ref=e115] [cursor=pointer]:
+        - /url: /en/apps/category/software-development
+      - link "Sports" [ref=e117] [cursor=pointer]:
+        - /url: /en/apps/category/sports
+      - link "Travel" [ref=e119] [cursor=pointer]:
+        - /url: /en/apps/category/travel
+      - link "Utilities" [ref=e121] [cursor=pointer]:
+        - /url: /en/apps/category/utilities
+      - link "Weather" [ref=e123] [cursor=pointer]:
+        - /url: /en/apps/category/weather
+      - link "Categories" [ref=e124] [cursor=pointer]:
+        - /url: /en/categories
+        - img
+        - text: Categories
+    - generic [ref=e125]:
+      - generic [ref=e126]:
+        - combobox "Country" [ref=e128] [cursor=pointer]:
+          - generic: Vietnam
+          - img
+        - link "Most Popular" [ref=e130] [cursor=pointer]:
+          - /url: /en/apps
+        - link "Recently Added" [ref=e132] [cursor=pointer]:
+          - /url: /en/apps?sort=new
+      - heading "Most Popular Apps - Vietnam" [level=1] [ref=e134]
+    - generic [ref=e135]:
+      - link "Submit New App" [ref=e136] [cursor=pointer]:
+        - /url: /en/apps/submit
+        - generic [ref=e138]:
+          - img [ref=e139]
+          - paragraph [ref=e142]: Submit New App
+          - paragraph [ref=e143]
+      - link "TikTok TikTok tiktok.com" [ref=e144] [cursor=pointer]:
+        - /url: /en/apps/tiktok
+        - generic [ref=e146]:
+          - img "TikTok" [ref=e148]
+          - paragraph [ref=e149]: TikTok
+          - paragraph [ref=e150]: tiktok.com
+      - link "Facebook Facebook facebook.com" [ref=e151] [cursor=pointer]:
+        - /url: /en/apps/facebook
+        - generic [ref=e153]:
+          - img "Facebook" [ref=e155]
+          - paragraph [ref=e156]: Facebook
+          - paragraph [ref=e157]: facebook.com
+      - link "YouTube YouTube youtube.com" [ref=e158] [cursor=pointer]:
+        - /url: /en/apps/youtube
+        - generic [ref=e160]:
+          - img "YouTube" [ref=e162]
+          - paragraph [ref=e163]: YouTube
+          - paragraph [ref=e164]: youtube.com
+      - link "ChatGPT ChatGPT chatgpt.com" [ref=e165] [cursor=pointer]:
+        - /url: /en/apps/chatgpt
+        - generic [ref=e167]:
+          - img "ChatGPT" [ref=e169]
+          - paragraph [ref=e170]: ChatGPT
+          - paragraph [ref=e171]: chatgpt.com
+      - link "Google Play Google Play play.google.com" [ref=e172] [cursor=pointer]:
+        - /url: /en/apps/google-play
+        - generic [ref=e174]:
+          - img "Google Play" [ref=e176]
+          - paragraph [ref=e177]: Google Play
+          - paragraph [ref=e178]: play.google.com
+      - link "Zalo Zalo zalo.me" [ref=e179] [cursor=pointer]:
+        - /url: /en/apps/zalo
+        - generic [ref=e181]:
+          - img "Zalo" [ref=e183]
+          - paragraph [ref=e184]: Zalo
+          - paragraph [ref=e185]: zalo.me
+      - link "Messenger Messenger messenger.com" [ref=e186] [cursor=pointer]:
+        - /url: /en/apps/messenger
+        - generic [ref=e188]:
+          - img "Messenger" [ref=e190]
+          - paragraph [ref=e191]: Messenger
+          - paragraph [ref=e192]: messenger.com
+      - link "Instagram Instagram instagram.com" [ref=e193] [cursor=pointer]:
+        - /url: /en/apps/instagram
+        - generic [ref=e195]:
+          - img "Instagram" [ref=e197]
+          - paragraph [ref=e198]: Instagram
+          - paragraph [ref=e199]: instagram.com
+      - link "Gmail Gmail google.com" [ref=e200] [cursor=pointer]:
+        - /url: /en/apps/gmail
+        - generic [ref=e202]:
+          - img "Gmail" [ref=e204]
+          - paragraph [ref=e205]: Gmail
+          - paragraph [ref=e206]: google.com
+      - link "Shopee Shopee shopee.com" [ref=e207] [cursor=pointer]:
+        - /url: /en/apps/shopee
+        - generic [ref=e209]:
+          - img "Shopee" [ref=e211]
+          - paragraph [ref=e212]: Shopee
+          - paragraph [ref=e213]: shopee.com
+      - link "BiliBili BiliBili bilibili.tv" [ref=e214] [cursor=pointer]:
+        - /url: /en/apps/bilibili-global
+        - generic [ref=e216]:
+          - img "BiliBili" [ref=e218]
+          - paragraph [ref=e219]: BiliBili
+          - paragraph [ref=e220]: bilibili.tv
+      - link "Telegram Telegram telegram.org" [ref=e221] [cursor=pointer]:
+        - /url: /en/apps/telegram
+        - generic [ref=e223]:
+          - img "Telegram" [ref=e225]
+          - paragraph [ref=e226]: Telegram
+          - paragraph [ref=e227]: telegram.org
+      - link "Canva Canva canva.com" [ref=e228] [cursor=pointer]:
+        - /url: /en/apps/canva
+        - generic [ref=e230]:
+          - img "Canva" [ref=e232]
+          - paragraph [ref=e233]: Canva
+          - paragraph [ref=e234]: canva.com
+      - link "CapCut CapCut capcut.com" [ref=e235] [cursor=pointer]:
+        - /url: /en/apps/capcut
+        - generic [ref=e237]:
+          - img "CapCut" [ref=e239]
+          - paragraph [ref=e240]: CapCut
+          - paragraph [ref=e241]: capcut.com
+      - link "Moon.vn Moon.vn moon.vn" [ref=e242] [cursor=pointer]:
+        - /url: /en/apps/moon-vn
+        - generic [ref=e244]:
+          - img "Moon.vn" [ref=e246]
+          - paragraph [ref=e247]: Moon.vn
+          - paragraph [ref=e248]: moon.vn
+      - link "Google Gemini Google Gemini gemini.google.com" [ref=e249] [cursor=pointer]:
+        - /url: /en/apps/google-bard
+        - generic [ref=e251]:
+          - img "Google Gemini" [ref=e253]
+          - paragraph [ref=e254]: Google Gemini
+          - paragraph [ref=e255]: gemini.google.com
+      - link "Nicegram Nicegram nicegram.app" [ref=e256] [cursor=pointer]:
+        - /url: /en/apps/nicegram
+        - generic [ref=e258]:
+          - img "Nicegram" [ref=e260]
+          - paragraph [ref=e261]: Nicegram
+          - paragraph [ref=e262]: nicegram.app
+      - link "Netflix Netflix netflix.com" [ref=e263] [cursor=pointer]:
+        - /url: /en/apps/netflix
+        - generic [ref=e265]:
+          - img "Netflix" [ref=e267]
+          - paragraph [ref=e268]: Netflix
+          - paragraph [ref=e269]: netflix.com
+      - link "TYT TYT tytnovel.com" [ref=e270] [cursor=pointer]:
+        - /url: /en/apps/tyt
+        - generic [ref=e272]:
+          - img "TYT" [ref=e274]
+          - paragraph [ref=e275]: TYT
+          - paragraph [ref=e276]: tytnovel.com
+      - link "MangaToon MangaToon mangatooncom.vn" [ref=e277] [cursor=pointer]:
+        - /url: /en/apps/mangatoon
+        - generic [ref=e279]:
+          - img "MangaToon" [ref=e281]
+          - paragraph [ref=e282]: MangaToon
+          - paragraph [ref=e283]: mangatooncom.vn
+      - link "FPT Chat FPT Chat chat.fpt.com" [ref=e284] [cursor=pointer]:
+        - /url: /en/apps/fpt-chat
+        - generic [ref=e286]:
+          - img "FPT Chat" [ref=e288]
+          - paragraph [ref=e289]: FPT Chat
+          - paragraph [ref=e290]: chat.fpt.com
+      - link "Duolingo Duolingo duolingo.com" [ref=e291] [cursor=pointer]:
+        - /url: /en/apps/duolingo
+        - generic [ref=e293]:
+          - img "Duolingo" [ref=e295]
+          - paragraph [ref=e296]: Duolingo
+          - paragraph [ref=e297]: duolingo.com
+      - link "Google Drive Google Drive google.com" [ref=e298] [cursor=pointer]:
+        - /url: /en/apps/google-drive
+        - generic [ref=e300]:
+          - img "Google Drive" [ref=e302]
+          - paragraph [ref=e303]: Google Drive
+          - paragraph [ref=e304]: google.com
+      - link "Microsoft Word Online Microsoft Word Online word.cloud.microsoft" [ref=e305] [cursor=pointer]:
+        - /url: /en/apps/microsoft-word
+        - generic [ref=e307]:
+          - img "Microsoft Word Online" [ref=e309]
+          - paragraph [ref=e310]: Microsoft Word Online
+          - paragraph [ref=e311]: word.cloud.microsoft
+      - link "Spotify Spotify open.spotify.com" [ref=e312] [cursor=pointer]:
+        - /url: /en/apps/spotify
+        - generic [ref=e314]:
+          - img "Spotify" [ref=e316]
+          - paragraph [ref=e317]: Spotify
+          - paragraph [ref=e318]: open.spotify.com
+      - link "WeCom WeCom work.weixin.qq.com" [ref=e319] [cursor=pointer]:
+        - /url: /en/apps/wecom
+        - generic [ref=e321]:
+          - img "WeCom" [ref=e323]
+          - paragraph [ref=e324]: WeCom
+          - paragraph [ref=e325]: work.weixin.qq.com
+      - link "Pinterest Pinterest pinterest.com" [ref=e326] [cursor=pointer]:
+        - /url: /en/apps/pinterest
+        - generic [ref=e328]:
+          - img "Pinterest" [ref=e330]
+          - paragraph [ref=e331]: Pinterest
+          - paragraph [ref=e332]: pinterest.com
+      - link "X X x.com" [ref=e333] [cursor=pointer]:
+        - /url: /en/apps/twitter
+        - generic [ref=e335]:
+          - img "X" [ref=e337]
+          - paragraph [ref=e338]: X
+          - paragraph [ref=e339]: x.com
+      - link "抖音 抖音 douyin.com" [ref=e340] [cursor=pointer]:
+        - /url: /en/apps/douyin
+        - generic [ref=e342]:
+          - img "抖音" [ref=e344]
+          - paragraph [ref=e345]: 抖音
+          - paragraph [ref=e346]: douyin.com
+      - link "Wattpad Wattpad wattpad.com" [ref=e347] [cursor=pointer]:
+        - /url: /en/apps/wattpad
+        - generic [ref=e349]:
+          - img "Wattpad" [ref=e351]
+          - paragraph [ref=e352]: Wattpad
+          - paragraph [ref=e353]: wattpad.com
+      - link "Google Search Google Search google.com" [ref=e354] [cursor=pointer]:
+        - /url: /en/apps/google
+        - generic [ref=e356]:
+          - img "Google Search" [ref=e358]
+          - paragraph [ref=e359]: Google Search
+          - paragraph [ref=e360]: google.com
+      - link "Google Translate Google Translate translate.google.com" [ref=e361] [cursor=pointer]:
+        - /url: /en/apps/google-translate
+        - generic [ref=e363]:
+          - img "Google Translate" [ref=e365]
+          - paragraph [ref=e366]: Google Translate
+          - paragraph [ref=e367]: translate.google.com
+      - link "Google Meet Google Meet meet.google.com" [ref=e368] [cursor=pointer]:
+        - /url: /en/apps/hangouts-meet
+        - generic [ref=e370]:
+          - img "Google Meet" [ref=e372]
+          - paragraph [ref=e373]: Google Meet
+          - paragraph [ref=e374]: meet.google.com
+      - link "ONUS ONUS onus.exchange" [ref=e375] [cursor=pointer]:
+        - /url: /en/apps/onus
+        - generic [ref=e377]:
+          - img "ONUS" [ref=e379]
+          - paragraph [ref=e380]: ONUS
+          - paragraph [ref=e381]: onus.exchange
+      - link "Google Photos Google Photos google.com" [ref=e382] [cursor=pointer]:
+        - /url: /en/apps/google-photos
+        - generic [ref=e384]:
+          - img "Google Photos" [ref=e386]
+          - paragraph [ref=e387]: Google Photos
+          - paragraph [ref=e388]: google.com
+      - link "Shopee Việt Nam Shopee Việt Nam shopee.vn" [ref=e389] [cursor=pointer]:
+        - /url: /en/apps/shopee-vietnam
+        - generic [ref=e391]:
+          - img "Shopee Việt Nam" [ref=e393]
+          - paragraph [ref=e394]: Shopee Việt Nam
+          - paragraph [ref=e395]: shopee.vn
+      - link "Zoom Zoom zoom.us" [ref=e396] [cursor=pointer]:
+        - /url: /en/apps/zoom
+        - generic [ref=e398]:
+          - img "Zoom" [ref=e400]
+          - paragraph [ref=e401]: Zoom
+          - paragraph [ref=e402]: zoom.us
+      - link "4English 4English 4englishapp.com" [ref=e403] [cursor=pointer]:
+        - /url: /en/apps/4english
+        - generic [ref=e405]:
+          - img "4English" [ref=e407]
+          - paragraph [ref=e408]: 4English
+          - paragraph [ref=e409]: 4englishapp.com
+      - link "Microsoft Teams Microsoft Teams microsoft.com" [ref=e410] [cursor=pointer]:
+        - /url: /en/apps/microsoft-teams
+        - generic [ref=e412]:
+          - img "Microsoft Teams" [ref=e414]
+          - paragraph [ref=e415]: Microsoft Teams
+          - paragraph [ref=e416]: microsoft.com
+      - link "Grok Grok grok.com" [ref=e417] [cursor=pointer]:
+        - /url: /en/apps/grok
+        - generic [ref=e419]:
+          - img "Grok" [ref=e421]
+          - paragraph [ref=e422]: Grok
+          - paragraph [ref=e423]: grok.com
+      - link "ibisPaint ibisPaint ibispaint.com" [ref=e424] [cursor=pointer]:
+        - /url: /en/apps/ibispaint
+        - generic [ref=e426]:
+          - img "ibisPaint" [ref=e428]
+          - paragraph [ref=e429]: ibisPaint
+          - paragraph [ref=e430]: ibispaint.com
+      - link "Discord Discord discord.com" [ref=e431] [cursor=pointer]:
+        - /url: /en/apps/discord
+        - generic [ref=e433]:
+          - img "Discord" [ref=e435]
+          - paragraph [ref=e436]: Discord
+          - paragraph [ref=e437]: discord.com
+      - link "Meta Business Suite Meta Business Suite business.facebook.com" [ref=e438] [cursor=pointer]:
+        - /url: /en/apps/facebook-business-manager
+        - generic [ref=e440]:
+          - img "Meta Business Suite" [ref=e442]
+          - paragraph [ref=e443]: Meta Business Suite
+          - paragraph [ref=e444]: business.facebook.com
+      - link "Google Sheets Google Sheets google.com" [ref=e445] [cursor=pointer]:
+        - /url: /en/apps/google-sheets
+        - generic [ref=e447]:
+          - img "Google Sheets" [ref=e449]
+          - paragraph [ref=e450]: Google Sheets
+          - paragraph [ref=e451]: google.com
+      - link "Microsoft PowerPoint Online Microsoft PowerPoint Online powerpoint.cloud.microsoft" [ref=e452] [cursor=pointer]:
+        - /url: /en/apps/microsoft-powerpoint
+        - generic [ref=e454]:
+          - img "Microsoft PowerPoint Online" [ref=e456]
+          - paragraph [ref=e457]: Microsoft PowerPoint Online
+          - paragraph [ref=e458]: powerpoint.cloud.microsoft
+      - link "Novel Toon Novel Toon noveltoon.mobi" [ref=e459] [cursor=pointer]:
+        - /url: /en/apps/novel-toon
+        - generic [ref=e461]:
+          - img "Novel Toon" [ref=e463]
+          - paragraph [ref=e464]: Novel Toon
+          - paragraph [ref=e465]: noveltoon.mobi
+      - link "WhatsApp WhatsApp whatsapp.com" [ref=e466] [cursor=pointer]:
+        - /url: /en/apps/whatsapp
+        - generic [ref=e468]:
+          - img "WhatsApp" [ref=e470]
+          - paragraph [ref=e471]: WhatsApp
+          - paragraph [ref=e472]: whatsapp.com
+      - link "Base.vn Base.vn base.vn" [ref=e473] [cursor=pointer]:
+        - /url: /en/apps/base
+        - generic [ref=e475]:
+          - img "Base.vn" [ref=e477]
+          - paragraph [ref=e478]: Base.vn
+          - paragraph [ref=e479]: base.vn
+      - link "Google Docs Google Docs google.com" [ref=e480] [cursor=pointer]:
+        - /url: /en/apps/google-docs
+        - generic [ref=e482]:
+          - img "Google Docs" [ref=e484]
+          - paragraph [ref=e485]: Google Docs
+          - paragraph [ref=e486]: google.com
+      - link "SoundCloud SoundCloud soundcloud.com" [ref=e487] [cursor=pointer]:
+        - /url: /en/apps/soundcloud
+        - generic [ref=e489]:
+          - img "SoundCloud" [ref=e491]
+          - paragraph [ref=e492]: SoundCloud
+          - paragraph [ref=e493]: soundcloud.com
+      - link "Weibo Weibo weibo.com" [ref=e494] [cursor=pointer]:
+        - /url: /en/apps/weibo
+        - generic [ref=e496]:
+          - img "Weibo" [ref=e498]
+          - paragraph [ref=e499]: Weibo
+          - paragraph [ref=e500]: weibo.com
+      - link "Google NotebookLM Google NotebookLM notebooklm.google" [ref=e501] [cursor=pointer]:
+        - /url: /en/apps/google-notebooklm
+        - generic [ref=e503]:
+          - img "Google NotebookLM" [ref=e505]
+          - paragraph [ref=e506]: Google NotebookLM
+          - paragraph [ref=e507]: notebooklm.google
+      - link "Microsoft Excel Online Microsoft Excel Online excel.cloud.microsoft" [ref=e508] [cursor=pointer]:
+        - /url: /en/apps/microsoft-excel
+        - generic [ref=e510]:
+          - img "Microsoft Excel Online" [ref=e512]
+          - paragraph [ref=e513]: Microsoft Excel Online
+          - paragraph [ref=e514]: excel.cloud.microsoft
+      - link "FPT Play FPT Play fptplay.vn" [ref=e515] [cursor=pointer]:
+        - /url: /en/apps/fpt-play
+        - generic [ref=e517]:
+          - img "FPT Play" [ref=e519]
+          - paragraph [ref=e520]: FPT Play
+          - paragraph [ref=e521]: fptplay.vn
+      - link "DeepSeek DeepSeek deepseek.com" [ref=e522] [cursor=pointer]:
+        - /url: /en/apps/deepseek
+        - generic [ref=e524]:
+          - img "DeepSeek" [ref=e526]
+          - paragraph [ref=e527]: DeepSeek
+          - paragraph [ref=e528]: deepseek.com
+      - link "ViettelPost ViettelPost viettelpost.com.vn" [ref=e529] [cursor=pointer]:
+        - /url: /en/apps/viettelpost
+        - generic [ref=e531]:
+          - img "ViettelPost" [ref=e533]
+          - paragraph [ref=e534]: ViettelPost
+          - paragraph [ref=e535]: viettelpost.com.vn
+      - link "Taobao Taobao taobao.com" [ref=e536] [cursor=pointer]:
+        - /url: /en/apps/taobao
+        - generic [ref=e538]:
+          - img "Taobao" [ref=e540]
+          - paragraph [ref=e541]: Taobao
+          - paragraph [ref=e542]: taobao.com
+      - link "Adobe Photoshop Adobe Photoshop adobe.com" [ref=e543] [cursor=pointer]:
+        - /url: /en/apps/adobe-photoshop-express
+        - generic [ref=e545]:
+          - img "Adobe Photoshop" [ref=e547]
+          - paragraph [ref=e548]: Adobe Photoshop
+          - paragraph [ref=e549]: adobe.com
+      - link "Xiaohongshu Xiaohongshu xiaohongshu.com" [ref=e550] [cursor=pointer]:
+        - /url: /en/apps/xiaohongshu
+        - generic [ref=e552]:
+          - img "Xiaohongshu" [ref=e554]
+          - paragraph [ref=e555]: Xiaohongshu
+          - paragraph [ref=e556]: xiaohongshu.com
+    - navigation [ref=e557]:
+      - link "Next" [ref=e559] [cursor=pointer]:
+        - /url: /en/apps?page=2
+        - text: Next
+        - img [ref=e560]
+  - generic [ref=e564]:
+    - generic [ref=e565]:
+      - generic [ref=e567]:
+        - generic [ref=e568]:
+          - paragraph [ref=e570]: Products
+          - link "WebCatalog Desktop" [ref=e572] [cursor=pointer]:
+            - /url: /en/desktop
+          - link "WebCatalog Atlas" [ref=e574] [cursor=pointer]:
+            - /url: /en/atlas
+          - link "Switchbar" [ref=e576] [cursor=pointer]:
+            - /url: /en/switchbar
+          - link "Singlebox" [ref=e578] [cursor=pointer]:
+            - /url: /en/singlebox
+        - generic [ref=e579]:
+          - paragraph [ref=e581]: Explore
+          - link "Downloads" [ref=e583] [cursor=pointer]:
+            - /url: /en/downloads
+          - link "Apps" [ref=e585] [cursor=pointer]:
+            - /url: /en/apps
+          - link "Spaces" [ref=e587] [cursor=pointer]:
+            - /url: /en/desktop/spaces
+          - link "Pricing" [ref=e589] [cursor=pointer]:
+            - /url: /en/pricing
+          - link "What's New" [ref=e591] [cursor=pointer]:
+            - /url: /en/changelog
+        - generic [ref=e592]:
+          - paragraph [ref=e594]: Resources
+          - link "Help" [ref=e596] [cursor=pointer]:
+            - /url: /en/help
+          - link "Docs" [ref=e598] [cursor=pointer]:
+            - /url: https://docs.webcatalog.io
+          - link "Community" [ref=e600] [cursor=pointer]:
+            - /url: https://community.webcatalog.io
+          - link "Affiliates" [ref=e602] [cursor=pointer]:
+            - /url: /en/affiliates
+          - link "System Status" [ref=e604] [cursor=pointer]:
+            - /url: https://status.webcatalog.io
+        - generic [ref=e605]:
+          - paragraph [ref=e607]: Company
+          - link "About" [ref=e609] [cursor=pointer]:
+            - /url: /en/about
+          - link "Blog" [ref=e611] [cursor=pointer]:
+            - /url: /en/blog
+          - link "Careers" [ref=e613] [cursor=pointer]:
+            - /url: /en/careers
+          - link "Media Kit" [ref=e615] [cursor=pointer]:
+            - /url: https://drive.google.com/drive/folders/1arApHk6u-YYsY_HBbty0ANlrfq8WHQMw?usp=sharing
+        - generic [ref=e616]:
+          - paragraph [ref=e618]: Legal
+          - link "Privacy Policy" [ref=e620] [cursor=pointer]:
+            - /url: /en/legal/privacy-policy
+          - link "Terms of Service" [ref=e622] [cursor=pointer]:
+            - /url: /en/legal/terms-of-service
+          - link "DMCA Policy" [ref=e624] [cursor=pointer]:
+            - /url: /en/legal/copyright-policy
+          - link "Impressum" [ref=e626] [cursor=pointer]:
+            - /url: /en/legal/impressum
+      - generic [ref=e627]:
+        - generic [ref=e628]:
+          - button "Appearance" [ref=e629] [cursor=pointer]:
+            - img
+            - generic [ref=e630]: Appearance
+          - combobox "Language" [ref=e631] [cursor=pointer]:
+            - generic: English
+            - img
+        - generic [ref=e632]:
+          - link "X (Twitter)" [ref=e633] [cursor=pointer]:
+            - /url: https://x.com/webcatalog_app
+            - img
+          - link "LinkedIn" [ref=e634] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/webcatalogapp/
+            - img
+          - link "YouTube" [ref=e635] [cursor=pointer]:
+            - /url: https://www.youtube.com/@WebCatalogApp
+            - img
+          - link "Facebook" [ref=e636] [cursor=pointer]:
+            - /url: https://www.facebook.com/WebCatalogApp/
+            - img
+          - link "Instagram" [ref=e637] [cursor=pointer]:
+            - /url: https://www.instagram.com/webcatalogapp/
+            - img
+          - link "Threads" [ref=e638] [cursor=pointer]:
+            - /url: https://www.threads.net/@webcatalogapp
+            - img
+          - link "Bluesky" [ref=e639] [cursor=pointer]:
+            - /url: https://bsky.app/profile/webcatalog.io
+            - img
+          - link "GitHub" [ref=e640] [cursor=pointer]:
+            - /url: https://github.com/webcatalog
+            - img
+        - generic [ref=e641]:
+          - button "Manage Cookies" [ref=e643] [cursor=pointer]
+          - button "Do Not Sell or Share My Personal Information" [ref=e645] [cursor=pointer]
+    - paragraph [ref=e647]: © 2025 WebCatalog, Inc.
+  - region "Notifications alt+T"
+  - alert [ref=e648]
+```
